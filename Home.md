@@ -7,6 +7,6 @@
 
 
 ##Learn More About Our Project
-####[Our Data]()
-####[Debate Transcript Parsing]()
-####[Machine Learning]()
+####[Our Data](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Our-Data)
+####[Debate Transcript Parsing](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Debate-Transcript-Parsing)
+####[Machine Learning](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Machine-Learning)
