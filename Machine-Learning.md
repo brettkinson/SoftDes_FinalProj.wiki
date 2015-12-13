@@ -1,7 +1,7 @@
 #Machine Learning
+Basic description
 
-###What is it?
-
+![Program flow]()
 
 ###How do Random Forests work?
 
