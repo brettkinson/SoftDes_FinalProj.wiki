@@ -3,5 +3,6 @@ This project has not simply been about generating code, it's also been about cre
 
 Design reviews helped us refine our project, learn more below
 
-#####[Debate Transcript Parsing]()
-#####[Machine Learning]()
+#####[Our Data](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Our-Data)
+#####[Debate Transcript Parsing](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Debate-Transcript-Parsing)
+#####[Machine Learning](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Machine-Learning)
