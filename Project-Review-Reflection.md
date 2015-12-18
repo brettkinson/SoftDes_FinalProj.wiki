@@ -1,9 +1,10 @@
-Reflection here
+##Reflection
 
-Added additional decision variables
+####Analysis   
 
-Additional potential tool for natural language processing.
 
-Splitting data into a testing set and training set for proper machine learning.
+####Design
 
-DESIGN REFLECTION; DIVISION OF LABOR REFLECTION
+####Division of Labor
+
+####Bug Report
