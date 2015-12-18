@@ -10,3 +10,6 @@ The best design decision that we made was to create modularity by way of classes
 This part of the project actually went very well.  Nobody was overwhelmed with more work than they expected and when it came time to integrate, the independent work that we did came together without too much of a headache.  
 
 ####Bug Report
+Because the debates we were pulling were formatted in a variety of ways, it was difficult creating parsing scripts that would be able to distinguish between formats and behave appropriately. This never manifested itself worse than in the case of one specific transcripth
+
+Applause, laughter, and such comments were in italics, while the names of the speakers were in bold
