@@ -29,6 +29,12 @@ Once all of that is completed, we perform the relatively simpler step of assigni
 
 Now that we've identified all of the potential participants, we need to determine the actual candidates in the debate. We compare each participant's average phrase length and total word count to the average of all the participants, and only select those which are within a certain calibrated number of standard deviations.
 
+```
+count_dev = std([self.counts[participant][0] for participant in lens.keys()])
+count_most = max([self.counts[participant][0] for participant in lens.keys()])
+count_thresh = count_most-(1.5*count_dev)
+```
+
 ###Counting
 Once the parsed dictionary has been created, we can begin counting all of the relevant information needed to encapsulate this debate.
 
