@@ -1,10 +1,10 @@
 **Who's in the group?**   
 John Bozzella, Brett Atkinson, Nur Shlapobersky
 
-**Is your project designed to integrate with another group's project, and if so, who is in that other group?**
+**Is your project designed to integrate with another group's project, and if so, who is in that other group?**   
 It is not designed to integrate with another team.
 
-**Does this project overlap with work you are doing for any other Olin courses, and if so, what courses are those?**
+**Does this project overlap with work you are doing for any other Olin courses, and if so, what courses are those?**   
 It will not overlap with any other course
 
 **What's the project?**   
