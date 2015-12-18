@@ -12,7 +12,7 @@ We are using a Random Forest Regressor to predict the polling outcomes of presid
 Our results are presented very simply.  Once the algorithm has learned, it is given a test set and predicts the outcome which is then printed, along with the test accuracy, (if the resulting polling data from the given test debate is known.) The program also displays a table of coefficients that correspond to the relative weight of each variable in the prediction.   
    
 
-Example of Random Forest output: 
+Example of Random Forest output (without sentiment analysis): 
 
     Test Accuracy:
     0.40925
