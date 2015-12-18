@@ -18,8 +18,8 @@ The next step of debate parsing is to identify the participants in the debate, a
 ```
 for ele in page:
     if (ele.find('p') is not None) and (ele.find('p') is not None):
-        debateBody = ele.findChildren('span', {'class': 'displaytext'}) + ele.findAll('p')
-        break
+       debateBody = ele.findChildren('span', {'class': 'displaytext'})+ele.findAll('p')
+       break
 
 for para in debateBody:
     if para.find('b') is not None:
