@@ -12,9 +12,9 @@ Poll Data was gathered from [Gallup](http://www.gallup.com/poll/154559/us-presid
 Although we gathered all of our debate data from one website, the actual layout of the transcripts was far from consistent. Some used boldface to denote speakers, some used italics, while some included a table of speakers in the header. Our debate parsing software is able to account for all of these layouts.
 
 ######A snippet of debate transcript from 2016
-![Sample Primary Debate](https://github.com/brettkinson/SoftDes_FinalProj/blob/master/2016_format.png)
+![Sample Primary Debate](https://github.com/brettkinson/SoftDes_FinalProj/blob/master/img/2016_format.png)
 ######A snippet of debate transcript from 1988
-![Sample Presidential Debate](https://github.com/brettkinson/SoftDes_FinalProj/blob/master/1988_format.png)
+![Sample Presidential Debate](https://github.com/brettkinson/SoftDes_FinalProj/blob/master/img/1988_format.png)
 
 
 #####Poll Data:
