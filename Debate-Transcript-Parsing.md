@@ -15,6 +15,16 @@ self.page = soup.findAll('td')
 ###Identifying Participants
 The next step of debate parsing is to identify the participants in the debate, and distinguish between the moderators, the guest speakers, random shouts, and more importantly, the candidates. To do this, we need to attempt three different methods, since our debates are formatted differently. We begin by returning to the html we initially grabbed, and the text that has been stored in boldface tags, and text that appears more than once we assume to be the bolded name of a speaker during the debate. We perform the same function with italic tags, and if we still haven't succeeded, we identify the first words of each line, and again determine which occur more than once.
 
+```
+for ele in page:
+    if (ele.find('p') is not None) and (ele.find('p') is not None):
+        debateBody = ele.findChildren('span', {'class': 'displaytext'}) + ele.findAll('p')
+        break
+
+for para in debateBody:
+    if para.find('b') is not None:
+```
+
 Once all of that is completed, we perform the relatively simpler step of assigning the appropriate lines of the debate to each candidate, and storing this information in a dictionary.
 
 Now that we've identified all of the potential participants, we need to determine the actual candidates in the debate. We compare each participant's average phrase length and total word count to the average of all the participants, and only select those which are within a certain calibrated number of standard deviations.
