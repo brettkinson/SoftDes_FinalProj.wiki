@@ -1,7 +1,7 @@
 #Debate Transcript Parsing
 To gather the appropriate data for machine learning, we had to create software that would transform a page of html into a set of numbers encapsulating a candidate's debate performance. Using BeautifulSoup (an html parsing package) and Python's natural affinity for language processing, we've created a program which parses any debate from the previously mentioned website. 
 
-![Program flow](https://github.com/brettkinson/SoftDes_FinalProj/blob/master/transcript_parsing.png)
+![Program flow](https://github.com/brettkinson/SoftDes_FinalProj/blob/master/img/transcript_parsing.png)
 
 ###Initial Preparation
 The first steps of debate parsing are done using the BeautifulSoup package. We utilize its parsing methods to grab the body of the debate as well as metadata such as the date on which this debate occurred, and whether it was a primary, vice-presidential, or presidential debate. We then extract the text of the debate, encode it as lists of lowercase utf-8 strings, and remove any popular pre-presidential titles (senator, mr, mrs, governor), to simplify name recognition.
