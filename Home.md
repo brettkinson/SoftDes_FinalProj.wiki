@@ -18,4 +18,4 @@ No header
 
 ###Learn More
 ######[Our Design](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Design)
-######[Project Deliverables](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Debate-Transcript-Parsing)
+######[Project Deliverables](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Deliverables)
