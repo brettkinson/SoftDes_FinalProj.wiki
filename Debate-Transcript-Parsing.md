@@ -10,7 +10,7 @@ The first steps of debate parsing are done using the BeautifulSoup package. We u
 The next step of debate parsing is to identify the participants in the debate, and distinguish between the moderators, the guest speakers, random shouts, and more importantly, the candidates.
 
 ###Counting
-
+Once the parsed dictionary has been created, we can begin counting all of the relevant information to encapsulate this debate.
 
 ###Sentiment Analysis
 In order to quantify 
