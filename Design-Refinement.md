@@ -1,6 +1,7 @@
 #Design Refinement
 
-###Updates
+###Updates   
+There were a few updates 
 
 
 ###Additions
