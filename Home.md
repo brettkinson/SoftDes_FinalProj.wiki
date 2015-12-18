@@ -6,11 +6,15 @@ We've used Python to create a predictive tool which analyzes the transcripts of 
 
 ######Sample Output of Our Program
 ```
+322
 using normals
-October 9, 1996
+October 11, 1992
 No header
-     kemp [6885, 44, 0]
-     gore [5637, 15, 2]
+     clinton [4494, 37, 1]
+     president bush [4876, 20, 1]
+     perot [4230, 37, 6]
+0
+1
 ```
 
 ###Learn More
