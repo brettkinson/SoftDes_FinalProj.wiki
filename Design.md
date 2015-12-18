@@ -1,7 +1,7 @@
 #Design
-This project has not simply been about generating code, it's also been about creating the proper design for our program.
+This project has not simply been about generating code, it's also been about finding and creating the proper design to suit our project's needs. Through feedback from in-class design reviews, and our own restructuring, we've been able to create more effective and organized code.
 
-Design reviews helped us refine our project, learn more below
+######Explore the links below to learn more about how specific parts of our software is designed
 
 #####[Our Data](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Our-Data)
 #####[Debate Transcript Parsing](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Debate-Transcript-Parsing)
