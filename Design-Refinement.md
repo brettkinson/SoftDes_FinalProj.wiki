@@ -1,6 +1,6 @@
 #Design Refinement
 
-[UML Diagram](https://github.com/brettkinson/SoftDes_FinalProj/blob/UML_Diagram.png)
+![UML Diagram](https://github.com/brettkinson/SoftDes_FinalProj/blob/UML_Diagram.png)
 
 ###Updates   
 There were a few updates to go with the initial work process and design review:  
