@@ -3,7 +3,7 @@ This project has not simply been about generating code, it's also been about fin
 
 ######High-level program flow diagram
 
-![](https://github.com/brettkinson/SoftDes_FinalProj/blob/master/program_flow.png)
+![](https://github.com/brettkinson/SoftDes_FinalProj/blob/master/img/program_flow.png)
 
 ######Explore the links below to learn more about how specific parts of our software is designed
 
