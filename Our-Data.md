@@ -4,7 +4,7 @@
 Debate Transcripts were gathered from the [UCSB American Presidency Project](http://www.presidency.ucsb.edu/debates.php)
 
 Poll Data was gathered from [Gallup](http://www.gallup.com/poll/154559/us-presidential-election-center.aspx)
-
+![Banner from the American Presidency Project](http://www.presidency.ucsb.edu/images/designstud2009.jpg)
 
 ###Samples
 
