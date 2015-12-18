@@ -6,8 +6,6 @@ Our project is, at its most basic, machine learning and data analysis of preside
 
 
 
-
-
 **Project Repository:**  
 https://github.com/brettkinson/SoftDes_FinalProj
  
