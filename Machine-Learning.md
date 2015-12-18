@@ -1,5 +1,7 @@
 #Machine Learning
 
+![Random Forest Regression Diagram](github.com/brettkinson/SoftDes_FinalProj/RFDiagram.png)
+
 ###How do Random Forests work?   
 Random Forests work by creating a "forest" of randomized decision trees, each which can take the given training data learn  
 an outcome based on that.  They actually can perform both classification and regression.  The decision trees can be   
