@@ -1,7 +1,4 @@
 #Machine Learning
-Basic description
-
-![Program flow]()
 
 ###How do Random Forests work?   
 Random Forests work by creating a "forest" of randomized decision trees, each which can take the given training data learn  
