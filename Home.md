@@ -7,5 +7,5 @@ We've used Python to create a predictive tool which analyzes the transcripts of 
 ![A picture of our software working]()
 
 ###Learn More
-######[Our Design](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Our-Data)
+######[Our Design](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Our-Design)
 ######[Project Deliverables](https://github.com/brettkinson/SoftDes_FinalProj/wiki/Debate-Transcript-Parsing)
