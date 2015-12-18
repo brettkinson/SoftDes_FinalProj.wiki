@@ -36,8 +36,15 @@ count_thresh = count_most-(1.5*count_dev)
 ```
 
 ###Counting
-Once the parsed dictionary has been created, we can begin counting all of the relevant information needed to encapsulate this debate.
+Once the parsed dictionary has been created, we can begin counting all of the relevant information needed to encapsulate this debate. We iterate through the parsed transcript to create a candidate word count, then iterate through the full transcript and identify name mentions, and count and assign applause or laughter sections.
 
+```
+for para in parsed.values():
+    for line in para:
+        for participant in participants:
+            if participant in line:
+                mentions[participant] += 1
+```
 
 ###Sentiment Analysis
 In order to quantify the average sentiment of each debate participant, we employed two separate Python packages - Pattern and Indico. Both packages provided general sentiment analysis, while Indico also gave political sentiment analysis. General sentiment measures the positivity of a speaker's statements and grades them on a scale of 0 to 1 (with 1 being very positive and 0 being the least). Using both packages for this allowed us to track two data points and raised our confidence in the results. Political sentiment grades a statement on its level of liberal- or conservative-ness. This is output as two separate scales, each from 0 to 1, with 0 being not at all liberal or conservative, and 1 being very much so. 
