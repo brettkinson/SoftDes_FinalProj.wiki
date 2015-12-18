@@ -1,6 +1,6 @@
 #Machine Learning
 
-![Random Forest Regression Diagram](github.com/brettkinson/SoftDes_FinalProj/RFDiagram.png)
+![Random Forest Regression Diagram](https://github.com/brettkinson/SoftDes_FinalProj/blob/master/RFDiagram.png)
 
 ###How do Random Forests work?   
 Random Forests work by creating a "forest" of randomized decision trees, each which can take the given training data learn  
