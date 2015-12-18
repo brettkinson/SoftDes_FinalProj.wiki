@@ -1,4 +1,4 @@
-**Who's in the group?**
+**Who's in the group?**   
 John Bozzella, Brett Atkinson, Nur Shlapobersky
 
 **Is your project designed to integrate with another group's project, and if so, who is in that other group?**
