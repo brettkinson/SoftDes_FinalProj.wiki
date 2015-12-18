@@ -6,6 +6,12 @@ To gather the appropriate data for machine learning, we had to create software t
 ###Initial Preparation
 The first steps of debate parsing are done using the BeautifulSoup package. We utilize its parsing methods to grab the body of the debate as well as metadata such as the date on which this debate occurred, and whether it was a primary, vice-presidential, or presidential debate. We then extract the text of the debate, encode it as lists of lowercase utf-8 strings, and remove any popular pre-presidential titles (senator, mr, mrs, governor), to simplify name recognition.
 
+```
+self.type = self.get_type(soup)
+self.date = soup.find('span', {'class': 'docdate'}).text.encode('utf-8')
+self.page = soup.findAll('td')
+```
+
 ###Identifying Participants
 The next step of debate parsing is to identify the participants in the debate, and distinguish between the moderators, the guest speakers, random shouts, and more importantly, the candidates. To do this, we need to attempt three different methods, since our debates are formatted differently. We begin by returning to the html we initially grabbed, and the text that has been stored in boldface tags, and text that appears more than once we assume to be the bolded name of a speaker during the debate. We perform the same function with italic tags, and if we still haven't succeeded, we identify the first words of each line, and again determine which occur more than once.
 
